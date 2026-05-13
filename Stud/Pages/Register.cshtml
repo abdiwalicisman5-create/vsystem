@@ -1,0 +1,22 @@
+@page
+@model RegisterModel
+
+<h2>Student Registration</h2>
+
+<form method="post">
+
+    <input asp-for="Name" placeholder="Name" />
+    <br />
+
+    <input asp-for="Address" placeholder="Address" />
+    <br />
+
+    <input asp-for="Date" type="date" />
+    <br />
+
+    <input asp-for="Department" placeholder="Department" />
+    <br />
+
+    <button type="submit">Register</button>
+
+</form>
